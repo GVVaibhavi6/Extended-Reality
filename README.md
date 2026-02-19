@@ -1,4 +1,3 @@
-Updated README
 # Extended Reality (AR Learning App)
 
 An Augmented Reality project that makes learning interactive by displaying 3D models and information using a smartphone camera.
