@@ -9,10 +9,10 @@ Educational information with audio
 Built for engaging, visual learning
 
 ## 🛠 Tech Stack
-Unity
-Vuforia SDK
-C#
-Sketchfab (3D models)
+- Unity
+- Vuforia SDK
+- C#
+- Sketchfab (3D models)
 
 ## -> How it Works
 1) Open the app
